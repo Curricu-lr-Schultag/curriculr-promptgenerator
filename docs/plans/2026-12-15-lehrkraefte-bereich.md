@@ -48,7 +48,7 @@ Q2 GK 135 / LK 180 Min.; neues Format (GKL) ersetzt in drei Fächern je eine Kla
 | Darstellungsleistung: Absenkung um eine Notenstufe (EF) bzw. bis zu zwei Notenpunkte (Q). | gelesen |
 | Vorhandene Fach-Vorlagen widersprechen sich scheinbar bei Q-GK (90–135 vs. 135–180). Beides passt zur Tabelle, je nach Halbjahr. | Folgerung |
 
-### 2.3 Fächerangebot der Schule (geshorst.de, Copyright 2025)
+### 2.3 Fächerangebot einer Gesamtschule (Beispiel)
 - **Wahlpflicht:** Arbeitslehre (Technik, Hauswirtschaft, Wirtschaftslehre), NW (Chemie, Biologie, Physik), Darstellen und Gestalten, Französisch, Türkisch (beide 2. Fremdsprache).
 - **E-Kurse:** Für FOR „mindestens zwei Erweiterungskurse in Deutsch, Mathematik, Englisch, Chemie", für FOR-Q drei. Differenzierungsfächer sind also D, E, M, Chemie.
 - **Oberstufe, Fächer:** Deutsch, Englisch, Französisch, Spanisch, Türkisch, Kunst oder Literatur; Geschichte, Sozialwissenschaften, Erdkunde, Pädagogik, Psychologie, Philosophie, ev./kath./islamische Religion; Mathematik, Biologie, Chemie, Physik, Sport.
@@ -143,7 +143,7 @@ Weiter ohne Build, ohne neue Abhängigkeit.
 | `site/schulentwicklung.html`, `site/js/app.js` | bisheriges Formular, umbenannt |
 | `tests/fixtures/golden-unterricht.json` | Referenzstand der neuen Prompts |
 
-Die Schul-Angaben von geshorst.de dienen als Prüfstein und für Beispiele („Muster-Gesamtschule"). Der Katalog gilt für Gesamtschulen in NRW allgemein, nicht für eine Schule.
+Die Angaben einer Beispielschule dienen als Prüfstein und für Beispiele („Muster-Gesamtschule"). Der Katalog gilt für Gesamtschulen in NRW allgemein, nicht für eine Schule.
 
 ### 3.7 Datenschutz
 Datenklasse 0 bleibt. Die Lerngruppe wird nur allgemein beschrieben („heterogen, Sprachförderbedarf in der Gruppe"). Neben dem Kopierknopf steht: „Keine Namen, keine Einzelnoten, keine Förderdiagnosen eingeben. Ergebnis fachlich prüfen." `DATENSCHUTZ.md` und Hilfe werden angepasst. Sollte ein Auftrag die Datenklasse erhöhen, stoppen wir und fragen nach.
@@ -209,5 +209,4 @@ Je Schritt ein Commit mit Conventional Commits. Ein Pull Request nach `main`, nu
 - [APO-GOSt, Fassung ab 01.08.2025](https://recht.nrw.de/lrgv/rechtsverordnung/01082025-verordnung-ueber-den-bildungsgang-und-die-abiturpruefung-der/)
 - [Pressemitteilung neue gymnasiale Oberstufe, 24.04.2026](https://www.land.nrw/pressemitteilung/nordrhein-westfalen-modernisiert-die-gymnasiale-oberstufe)
 - [Textgenerierende KI (MSB NRW)](https://www.schulministerium.nrw/textgenerierende-ki) · [AIS.chat](https://www.schulministerium.nrw/ki-chatbot-aischat)
-- Schulseite: Oberstufe [Allgemeine Informationen](https://www.geshorst.de/lernen/oberstufe/allgemeine-informationen/), [Projektkurse](https://www.geshorst.de/lernen/oberstufe/projektkurse/), [Wahlpflicht](https://www.geshorst.de/lernen/schullaufbahn/das-wahlpflichtfach-2/), [Abschlüsse Sek I](https://www.geshorst.de/lernen/schullaufbahn/abschluesse-der-sekundarstufe-i/)
 - [Handreichung Prompting (Uni Mainz)](https://www.zq.uni-mainz.de/files/2026/07/Handreichung-Prompting.pdf)
