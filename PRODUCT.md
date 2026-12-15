@@ -20,4 +20,5 @@
 |---|---|---|
 | TypeScript, ESLint, Prettier | nicht vorhanden | kleines Projekt ohne Zusatzprogramme |
 | Einführungstour | fehlt | offen |
+| Druckfuß mit Datum auf Hilfe und Datenschutz | nur Version | Seiten ohne JavaScript |
 | Oberflächentests mit Testing Library und axe | fehlen | offen |

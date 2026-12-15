@@ -29,6 +29,9 @@ function updateExamples() {
 function updateMeta() {
   $('prompt-char-count').textContent = `${previewArea.value.length.toLocaleString('de-DE')} Zeichen`;
   $('print-prompt').textContent = previewArea.value;
+  // Version comes from the page footer, so the bump script has one place per page.
+  const version = document.querySelector('.cl-footer').textContent.match(/Version (\S+)/)[1];
+  $('print-stamp').textContent = `Stand: ${new Date().toLocaleDateString('de-DE', { day: '2-digit', month: '2-digit', year: 'numeric' })} · Curricu:lr Promptgenerator ${version}`;
 }
 
 function setPreviewStatus(edited) {
