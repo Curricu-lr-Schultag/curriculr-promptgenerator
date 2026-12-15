@@ -4,6 +4,7 @@ Diese Übersicht ist keine Rechtsberatung. Verantwortlich für den Datenschutz i
 
 ## Datenklasse
 **Klasse 0:** Das Werkzeug ist nicht für personenbezogene Daten gedacht. Nur anonymisierte oder zusammengefasste Angaben eingeben.
+Im Bereich „Unterricht und Prüfungen“ wird die Lerngruppe nur allgemein beschrieben. Keine Namen, Einzelnoten oder Förderdiagnosen eingeben. Die erzeugten Prompts weisen die KI darauf hin.
 
 ## Speicherung
 Keine. Kein Browser-Speicher, keine Cookies, kein Tracking. Eingaben verschwinden beim Schließen oder Neuladen.
