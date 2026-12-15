@@ -1,0 +1,10 @@
+{
+  "name": "curriculr-promptgenerator",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Curricu:lr Promptgenerator – strukturierte KI-Aufträge für die Schulentwicklung an Gesamtschulen (NRW)",
+  "license": "MPL-2.0",
+  "scripts": {
+    "test": "node --test"
+  }
+}
