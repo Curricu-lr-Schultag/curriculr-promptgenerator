@@ -4,6 +4,8 @@ Format: [Keep a Changelog](https://keepachangelog.com/de/1.1.0/) · [Semantic Ve
 
 ## [Unreleased]
 
+## [0.2.0] – 2026-12-15
+
 ### Neu
 - Bereich **Unterricht und Prüfungen** steht an erster Stelle: Aufträge für Unterrichtsstunde, Unterrichtsreihe, Klassenarbeit oder Lernkontrolle (Sekundarstufe I), Klausur (Sekundarstufe II) und Erwartungshorizont.
 - Hinweise zu Anzahl und Dauer von Klassenarbeiten und Klausuren mit Quelle und Stand.
