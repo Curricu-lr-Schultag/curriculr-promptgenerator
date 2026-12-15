@@ -186,23 +186,45 @@ anklicken, zusätzlich Doppelklick auf `index.html`; Druck in Edge und Safari.
 - Abgrenzung: `curriculr-klausurplaner` plant **Termine** von Klausuren, `curriculr-unterricht` verwaltet Stunden und Dateien.
   Der Promptgenerator **formuliert Aufträge** für Texte. Damit es keine Verwechslung gibt, heißen die Aufträge „Klausur erstellen“ und „Klassenarbeit erstellen“, nicht „Klausurplanung“.
 
-## 4. Umsetzung in Schritten
-1. Umzug des bisherigen Formulars nach `schulentwicklung.html`, Tests angepasst, Verhalten unverändert.
-2. Katalog mit Stufen, Fächern, Kursarten und Hinweisen (Zahlen erst nach Prüfung am Original).
-3. Prompts für die fünf Aufträge der Phase 0.2.0 mit Referenzstand.
-4. Oberfläche, Reiter, Auftragskarten, Vorschau, mobile Kopierleiste.
-5. Fach-Bausteine Chemie und Geschichte.
-6. Dokumentation, Ansicht prüfen (auch unter Unterordner und als Datei, siehe 3.10), Pull Request. Das Veröffentlichen entscheiden Sie.
-7. Danach, in `curriculr-federmaeppchen`: Kachel-Text und Vorschaubild anpassen (eigener Zweig).
+## 4. Umsetzung in Schritten (Stand 15.12.2026: alle sieben Schritte erledigt)
+1. Umzug des bisherigen Formulars nach `schulentwicklung.html`, Tests angepasst, Verhalten unverändert. Erledigt.
+2. Katalog mit Stufen, Fächern, Kursarten und Hinweisen. Erledigt; Zahlen noch nicht am Original gegengelesen (siehe 5).
+3. Prompts für die fünf Aufträge der Phase 0.2.0 mit Referenzstand. Erledigt.
+4. Oberfläche, Reiter, Auftragskarten, Vorschau, mobile Kopierleiste. Erledigt.
+5. Fach-Bausteine Chemie und Geschichte. Erledigt.
+6. Dokumentation, Ansicht prüfen, Pull Request. Erledigt (Pull Request #1), Version 0.2.0 veröffentlicht (Tag `v0.2.0`, Pull Request #4).
+7. In `curriculr-federmaeppchen`: Kachel-Text angepasst (Pull Request #2). Das Vorschaubild blieb unverändert.
 
-Je Schritt ein Commit mit Conventional Commits. Ein Pull Request nach `main`, nur auf Ihre Anweisung.
+Je Schritt ein Commit mit Conventional Commits. Pull Requests nach `main` und Tags nur auf Anweisung der Projektleitung.
 
-## 5. Offene Punkte (Entscheidung durch die Projektleitung)
-1. **Seitenaufbau:** B (zwei Seiten) bestätigen?
-2. **Umfang:** Phase 0.2.0 nur Planen und Prüfen, Material und Klasse später?
-3. **Begriffe Sek I:** Wie heißen schriftliche Überprüfungen in Chemie und Geschichte an der Schule (Klassenarbeit, Test, Lernkontrolle)? Davon hängen Titel und Hinweise ab.
-4. **Stundenlänge:** Eine vorhandene Fach-Vorlage nennt 67-Minuten-Doppelstunden, die Schulseite nichts dazu. Als Auswahl im Formular anbieten (45, 60, 67, 90, andere)?
-5. **Prüfung der Zahlen:** Die Q-Phasen-Tabelle und Tabelle 4 am BASS-PDF gegenlesen, bevor Hinweise erscheinen.
+## 5. Stand und offene Punkte
+
+### Entschieden
+- Seitenaufbau: zwei Seiten mit Reitern (Unterricht und Prüfungen, Schulentwicklung).
+- Umfang 0.2.0: nur Planen und Prüfen. Material und Klasse folgen später.
+
+### Offen: Prüfungen vor der Weitergabe (Release-Checkliste)
+1. Seite in Edge und Safari ansehen und als PDF drucken (bisher nur in Chromium simuliert).
+2. Kopieren und Knopf **Übersicht** auf einem echten Gerät prüfen.
+3. In IServ prüfen, auch eingebettet und als Datei per Doppelklick (`file://`).
+
+### Offen: Inhalt und Fachliches
+4. Zahlen der APO-S I (Tabelle 4) und der Qualifikationsphase am BASS-Original gegenlesen. Für die Q-Phase stehen bewusst keine Minutenangaben im Tool.
+5. Neue APO-GOSt (ab 01.08.2027, GV. NRW. 16.07.2026, S. 457) inhaltlich lesen und die Hinweise rechtzeitig anpassen.
+6. Fächerliste Sek I als Beispielliste von der Fachschaft oder Schulleitung bestätigen lassen.
+7. Begriffe für schriftliche Überprüfungen in Chemie und Geschichte (Klassenarbeit, Test, Lernkontrolle) bestätigen.
+8. Stundenlänge: bisher freies Feld mit Vorschlägen. Festlegen, ob eine feste Auswahl (45, 60, 67, 90) besser ist.
+
+### Offen: Weiterentwicklung
+9. Phase 0.3.0: Material und Differenzierung. Phase 0.4.0: Klasse und Eltern. Datenklasse bleibt 0.
+10. Federmäppchen: Das Kachelbild passt für beide Bereiche. Ein eigenes Bild für Unterricht wäre neu zu erzeugen. Der Eintrag zur Kachel steht dort noch unter „Unreleased"; eine eigene Version ist nicht vorbereitet.
+11. Changelog: Der Inhalt von Pull Request #3 (Beispielliste der Fächer) steht nicht in den Release-Notizen von 0.2.0. In die nächste Version aufnehmen.
+
+### Offen: Werkzeuge und Aufräumen
+12. Design-Hinweis „flache Schrifthierarchie": folgt aus der Familien-Schriftskala (24/18/15 px). Änderung nur in `curriculr-design`.
+13. Design-Hinweise „low-contrast (attribution unknown)": nicht reproduzierbar. Gemessen auf allen vier Seiten, hell und dunkel, kleinster Wert 5,00 : 1. Keine Ausnahme gesetzt.
+14. Impeccable: neuere Version v4.13.16 verfügbar (`npx impeccable update`); `/impeccable doctor` meldet Einrichtungsprobleme (`PRODUCT.md`-Schema).
+15. Zusammengeführte Zweige auf GitHub, die noch nicht gelöscht sind: `chore/release-0.2.0`, `docs/beispielliste-faecher`.
 
 ## 6. Quellen
 - [Anzahl der Klassenarbeiten (MSB NRW)](https://www.schulministerium.nrw/anzahl-der-klassenarbeiten)
