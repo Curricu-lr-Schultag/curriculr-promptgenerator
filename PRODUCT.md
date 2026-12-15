@@ -22,3 +22,4 @@
 | Einführungstour | fehlt | offen |
 | Druckfuß mit Datum auf Hilfe und Datenschutz | nur Version | Seiten ohne JavaScript |
 | Oberflächentests mit Testing Library und axe | fehlen | offen |
+| Nach `main` nur per Pull Request | einmal übergangen | Die erste Fassung wurde direkt als `main` veröffentlicht, um keine persönlichen Kontodaten zu zeigen. Spätere Änderungen laufen über Pull Requests. |
