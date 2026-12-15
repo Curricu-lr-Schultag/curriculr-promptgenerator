@@ -48,13 +48,14 @@ Q2 GK 135 / LK 180 Min.; neues Format (GKL) ersetzt in drei Fächern je eine Kla
 | Darstellungsleistung: Absenkung um eine Notenstufe (EF) bzw. bis zu zwei Notenpunkte (Q). | gelesen |
 | Vorhandene Fach-Vorlagen widersprechen sich scheinbar bei Q-GK (90–135 vs. 135–180). Beides passt zur Tabelle, je nach Halbjahr. | Folgerung |
 
-### 2.3 Fächerangebot einer Gesamtschule (Beispiel)
-- **Wahlpflicht:** Arbeitslehre (Technik, Hauswirtschaft, Wirtschaftslehre), NW (Chemie, Biologie, Physik), Darstellen und Gestalten, Französisch, Türkisch (beide 2. Fremdsprache).
-- **E-Kurse:** Für FOR „mindestens zwei Erweiterungskurse in Deutsch, Mathematik, Englisch, Chemie", für FOR-Q drei. Differenzierungsfächer sind also D, E, M, Chemie.
-- **Oberstufe, Fächer:** Deutsch, Englisch, Französisch, Spanisch, Türkisch, Kunst oder Literatur; Geschichte, Sozialwissenschaften, Erdkunde, Pädagogik, Psychologie, Philosophie, ev./kath./islamische Religion; Mathematik, Biologie, Chemie, Physik, Sport.
-- **Leistungskurse** (Änderungen je nach Anwahl vorbehalten): Deutsch, Englisch, Kunst, Geschichte, Pädagogik, Mathematik, Biologie. **Chemie und Physik gibt es nur als Grundkurs.**
-- **Projektkurse:** Theater-Werkstatt, Geschichte, Pädagogik, Naturwissenschaften, Europa.
-- **Nicht gefunden:** vollständige Fächerliste Sek I, Stundentafel, Stundenlänge, Beginn der Differenzierung.
+### 2.3 Fächerangebot einer Gesamtschule (Beispielliste)
+Das Angebot unterscheidet sich je Schule. Die Liste dient als Beispiel für Prüfung und Mustertexte, nicht als Aussage über eine bestimmte Schule.
+- **Wahlpflicht (Sek I):** Arbeitslehre, Naturwissenschaften, Darstellen und Gestalten, zweite Fremdsprache.
+- **Erweiterungskurse (E-Kurse):** Für den Abschluss FOR mindestens zwei, für FOR-Q drei. Differenzierungsfächer sind in der Regel Deutsch, Englisch, Mathematik und ein naturwissenschaftliches Fach.
+- **Oberstufe, Fächer:** Sprachen, Gesellschaftswissenschaften, Mathematik, Naturwissenschaften, Sport, Religion oder Philosophie.
+- **Leistungskurse:** In der Q-Phase gibt es zwei je Schülerin und Schüler. Welche Fächer angeboten werden, legt die Schule fest.
+- **Projektkurse:** Angebot je Schule.
+- **Nicht berücksichtigt:** vollständige Fächerliste Sek I, Stundentafel, Stundenlänge, Beginn der Differenzierung (je Schule verschieden).
 
 ### 2.4 KI-Vorgaben und Nutzung
 - Leitfaden MSB NRW (Februar 2023, nur HTML-Seite gelesen): keine personenbezogenen Daten der Lernenden eingeben; Ausgaben prüft die Lehrkraft („Filter Mensch"); Aufgaben so stellen, dass sie nicht allein mit KI lösbar sind. Für **Erstellung** von Klassenarbeiten durch Lehrkräfte gibt es keine eigene Regel.
