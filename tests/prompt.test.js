@@ -7,7 +7,7 @@ const buildPromptText = require('../site/js/prompt.js');
 const examples = require('../site/js/data.js');
 const golden = require('./fixtures/golden-prompts.json');
 
-const html = readFileSync(join(__dirname, '..', 'site', 'index.html'), 'utf8');
+const html = readFileSync(join(__dirname, '..', 'site', 'schulentwicklung.html'), 'utf8');
 const decode = (s) => s.replaceAll('&amp;', '&');
 const options = (id) => {
   const select = html.split(`id="${id}"`)[1].split('</select>')[0];

@@ -24,6 +24,11 @@ h3 { font: var(--cl-text-label); }
 /* ---- Layout ---- */
 .page { flex: 1; width: 100%; max-width: 1280px; margin: 0 auto; padding: var(--cl-space-6) var(--cl-space-4); box-sizing: border-box; }
 .intro { margin: 0 0 var(--cl-space-4); color: var(--cl-ink-500); }
+/* Area switch: two pages, so links carry aria-current instead of the family's aria-selected. */
+.areas { margin-bottom: var(--cl-space-4); }
+a.cl-tab { display: inline-flex; align-items: center; min-height: var(--cl-hit-min); text-decoration: none; }
+.cl-tab[aria-current="page"] { color: var(--cl-marine-800); border-bottom-color: var(--cl-marine-800); }
+@media (pointer: coarse) { a.cl-tab { min-height: var(--cl-hit-touch); } }
 .filters { display: flex; flex-wrap: wrap; gap: var(--cl-space-2); margin-bottom: var(--cl-space-6); }
 .filter { min-height: var(--cl-hit-min); padding: 0 var(--cl-space-3); font: var(--cl-text-label); color: var(--cl-ink-900); background: var(--cl-surface); border: 1px solid var(--cl-line); border-radius: var(--cl-radius-pill); cursor: pointer; }
 .filter:hover { border-color: var(--cl-marine-500); }
@@ -49,6 +54,41 @@ label { font: var(--cl-text-label); }
 .example { display: flex; align-items: flex-start; justify-content: space-between; gap: var(--cl-space-2); margin-bottom: var(--cl-space-1); }
 .example button { flex: none; }
 .form-actions { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--cl-space-2); padding-top: var(--cl-space-4); border-top: 1px solid var(--cl-line); }
+
+/* ---- Unterricht und Prüfungen: job cards, field grid, hints, mobile copy bar ---- */
+.tasks { display: grid; gap: var(--cl-space-3); grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); min-width: 0; margin: 0; padding: 0; border: 0; }
+.tasks legend { padding: 0; margin-bottom: var(--cl-space-2); font: var(--cl-text-label); }
+.task { position: relative; display: block; }
+.task__input { position: absolute; inset: 0; z-index: 1; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.task__body { display: grid; gap: var(--cl-space-1); align-content: start; box-sizing: border-box; height: 100%; padding: var(--cl-space-3) var(--cl-space-4); color: var(--cl-ink-900); background: var(--cl-surface); border: 1px solid var(--cl-line); border-radius: var(--cl-radius-md); }
+.task__body svg { color: var(--cl-marine-800); }
+.task__title { font: var(--cl-text-label); }
+.task__text { font: var(--cl-text-small); color: var(--cl-ink-500); }
+.task:hover .task__body { border-color: var(--cl-marine-500); }
+.task__input:checked + .task__body { background: var(--cl-marine-100); border-color: var(--cl-marine-800); box-shadow: inset 0 0 0 1px var(--cl-marine-800); }
+.task__input:checked + .task__body .task__title { font-weight: 700; color: var(--cl-marine-800); }
+.task__input:focus-visible + .task__body { box-shadow: var(--cl-focus-ring); }
+.fields { display: grid; gap: var(--cl-space-4); grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); }
+.hints { align-items: flex-start; }
+.hints svg { flex: none; margin-top: 2px; }
+.hints ul { margin: var(--cl-space-1) 0 0; padding-left: var(--cl-space-4); }
+.hints li { margin-bottom: var(--cl-space-1); }
+.more summary { display: flex; align-items: center; min-height: var(--cl-hit-min); font: var(--cl-text-label); cursor: pointer; }
+.more[open] summary { margin-bottom: var(--cl-space-3); }
+.copybar { display: none; }
+@media (max-width: 1023px) {
+  .copybar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 10; display: flex; gap: var(--cl-space-2); padding: var(--cl-space-3) var(--cl-space-4); background: var(--cl-surface); border-top: 1px solid var(--cl-line); }
+  .copybar .cl-button:first-child { flex: 1; }
+  .copybar a.cl-button { text-decoration: none; }
+  .cl-root { padding-bottom: 72px; }
+  #btn-copy { display: none; }
+}
+/* Compact job cards on phones: icon and title in one row, so the fields stay within reach. */
+@media (max-width: 639px) {
+  .tasks { gap: var(--cl-space-2); }
+  .task__body { grid-template-columns: auto 1fr; align-items: center; column-gap: var(--cl-space-3); padding: var(--cl-space-2) var(--cl-space-3); min-height: var(--cl-hit-touch); }
+  .task__text { display: none; }
+}
 
 /* ---- Preview ---- */
 .editor { min-height: 480px; font-family: var(--cl-font-mono); font-size: 14px; background: var(--cl-bg); }
