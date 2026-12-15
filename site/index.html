@@ -26,114 +26,108 @@
   </header>
 
   <main id="inhalt" class="page">
-    <p class="intro">Aufträge an KI-Dienste für die Gesamtschule NRW (Klassen 5–13). Eingaben werden nicht gespeichert.</p>
-
-    <nav class="filters cl-no-print" aria-label="Bereiche des Referenzrahmens Schulqualität NRW">
-        <button type="button" class="filter" data-category="all" aria-pressed="true">Alle (21)</button>
-        <button type="button" class="filter" data-category="lehren-lernen" aria-pressed="false">1 · Lehren &amp; Lernen (4)</button>
-        <button type="button" class="filter" data-category="ergebnisse-pruefungen" aria-pressed="false">2 · Ergebnisse &amp; Prüfungen (3)</button>
-        <button type="button" class="filter" data-category="foerderung-uebergaenge" aria-pressed="false">3 · Förderung &amp; Übergänge (4)</button>
-        <button type="button" class="filter" data-category="digitales-querschnitt" aria-pressed="false">4 · Digitales &amp; Prävention (3)</button>
-        <button type="button" class="filter" data-category="schulkultur-ganztag" aria-pressed="false">5 · Schulkultur &amp; Ganztag (3)</button>
-        <button type="button" class="filter" data-category="fuehrung-management" aria-pressed="false">6 · Führung &amp; Planung (4)</button>
+    <nav class="cl-tabs areas cl-no-print" aria-label="Bereiche">
+      <a class="cl-tab" href="index.html" aria-current="page">Unterricht und Prüfungen</a>
+      <a class="cl-tab" href="schulentwicklung.html">Schulentwicklung</a>
     </nav>
+    <p class="intro">Aufträge an KI-Dienste für Unterricht und Prüfungen an der Gesamtschule NRW. Eingaben werden nicht gespeichert.</p>
 
     <div class="workspace">
       <section class="cl-card panel cl-no-print" aria-labelledby="form-heading">
         <div class="panel__head">
-          <h2 id="form-heading">1. Rahmenbedingungen und Eingaben</h2>
-          <button type="button" id="btn-fill-example" class="cl-button cl-button--secondary"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Beispielwerte laden</button>
+          <h2 id="form-heading">1. Auftrag und Rahmen</h2>
+          <button type="button" id="btn-example" class="cl-button cl-button--secondary"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Beispielwerte laden</button>
         </div>
 
         <form id="prompt-form" class="stack" aria-labelledby="form-heading" novalidate>
-          <div class="cl-field">
-            <div class="label-row">
-              <label for="handlungsfeld">Handlungsfeld</label>
-              <span id="handlungsfeld-count-badge" class="cl-chip">Auswahlfeld · 21 Felder</span>
+          <fieldset class="tasks">
+            <legend>Was möchten Sie erstellen?</legend>
+            <label class="task">
+              <input class="task__input" type="radio" name="auftrag" value="stunde" checked>
+              <span class="task__body"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg><span class="task__title">Unterrichtsstunde planen</span><span class="task__text">Verlauf mit Lernzielen, Phasen und Differenzierung</span></span>
+            </label>
+            <label class="task">
+              <input class="task__input" type="radio" name="auftrag" value="reihe">
+              <span class="task__body"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></svg><span class="task__title">Unterrichtsreihe planen</span><span class="task__text">Abfolge der Stunden mit Kompetenzen und Überprüfung</span></span>
+            </label>
+            <label class="task">
+              <input class="task__input" type="radio" name="auftrag" value="arbeit">
+              <span class="task__body"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg><span class="task__title">Klassenarbeit oder Lernkontrolle erstellen</span><span class="task__text">Sekundarstufe I, mit Erwartungshorizont</span></span>
+            </label>
+            <label class="task">
+              <input class="task__input" type="radio" name="auftrag" value="klausur">
+              <span class="task__body"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></svg><span class="task__title">Klausur erstellen</span><span class="task__text">Sekundarstufe II, mit Erwartungshorizont</span></span>
+            </label>
+            <label class="task">
+              <input class="task__input" type="radio" name="auftrag" value="ewh">
+              <span class="task__body"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m3 17 2 2 4-4"/><path d="m3 7 2 2 4-4"/><path d="M13 6h8"/><path d="M13 12h8"/><path d="M13 18h8"/></svg><span class="task__title">Erwartungshorizont zu eigener Aufgabe</span><span class="task__text">Bewertungsraster für Ihre Aufgabenstellung</span></span>
+            </label>
+          </fieldset>
+
+          <div class="fields">
+            <div class="cl-field">
+              <label for="stufe">Stufe</label>
+              <select class="cl-select" id="stufe" name="stufe"></select>
             </div>
-            <span id="handlungsfeld-hint" class="cl-field__hint">Gegliedert nach Referenzrahmen Schulqualität NRW und Gesamtschulpraxis (Kl. 5–13).</span>
-            <select class="cl-select" id="handlungsfeld" name="handlungsfeld" aria-describedby="handlungsfeld-hint">
-              <optgroup label="1. Lehren &amp; Lernen (Unterricht, Differenzierung, Curricula)" data-group="lehren-lernen">
-                <option value="Unterrichtsentwicklung &amp; schulinterne Curricula (Sek I / Sek II)">Unterrichtsentwicklung &amp; schulinterne Curricula (Sek I / Sek II)</option>
-                <option value="Äußere &amp; innere Differenzierung (G-/E-Kurse, Wahlpflichtbereich WP I)">Äußere &amp; innere Differenzierung (G-/E-Kurse, Wahlpflichtbereich WP I)</option>
-                <option value="Selbstgesteuertes Lernen, Lernzeiten (SegeL) &amp; EVA-Phasen (Sek I / Sek II)">Selbstgesteuertes Lernen, Lernzeiten (SegeL) &amp; EVA-Phasen (Sek I / Sek II)</option>
-                <option value="Durchgängige Sprachbildung &amp; sprachsensibler Fachunterricht (Kl. 5–13)">Durchgängige Sprachbildung &amp; sprachsensibler Fachunterricht (Kl. 5–13)</option>
-              </optgroup>
-              <optgroup label="2. Ergebnisse, Prüfungen &amp; Diagnostik" data-group="ergebnisse-pruefungen">
-                <option value="Leistungsbewertung, Prüfungen &amp; Abschlüsse (VERA 8, ZP 10, Zentralabitur)">Leistungsbewertung, Prüfungen &amp; Abschlüsse (VERA 8, ZP 10, Zentralabitur)</option>
-                <option value="Klausur-, Klassenarbeits- &amp; Prüfungsplanung (Taktung, Nachschreiber, Sek I/II)">Klausur-, Klassenarbeits- &amp; Prüfungsplanung (Taktung, Nachschreiber, Sek I/II)</option>
-                <option value="Lernstandsdiagnostik, Kompetenzraster &amp; individuelle Rückmeldekultur">Lernstandsdiagnostik, Kompetenzraster &amp; individuelle Rückmeldekultur</option>
-              </optgroup>
-              <optgroup label="3. Individuelle Förderung, Übergänge &amp; Berufsorientierung" data-group="foerderung-uebergaenge">
-                <option value="Individuelle Förderung, Inklusion &amp; Gemeinsames Lernen (AO-SF, MPT, DaZ)">Individuelle Förderung, Inklusion &amp; Gemeinsames Lernen (AO-SF, MPT, DaZ)</option>
-                <option value="Begabungsförderung, Forderangebote &amp; Wettbewerbe (MINT, Sprachen, Kultur)">Begabungsförderung, Forderangebote &amp; Wettbewerbe (MINT, Sprachen, Kultur)</option>
-                <option value="Übergänge &amp; Schullaufbahnberatung (Grundschule → Kl. 5, Sek I → EF/Q1/Q2)">Übergänge &amp; Schullaufbahnberatung (Grundschule → Kl. 5, Sek I → EF/Q1/Q2)</option>
-                <option value="Berufliche Orientierung, Praxisphasen &amp; Anschlüsse (KAoA, Praktika, Sek I/II)">Berufliche Orientierung, Praxisphasen &amp; Anschlüsse (KAoA, Praktika, Sek I/II)</option>
-              </optgroup>
-              <optgroup label="4. Digitalisierung, BNE &amp; Prävention" data-group="digitales-querschnitt">
-                <option value="Lernen im digitalen Wandel, Medienkonzept &amp; KI im Unterricht (MKR NRW)">Lernen im digitalen Wandel, Medienkonzept &amp; KI im Unterricht (MKR NRW)</option>
-                <option value="Bildung für nachhaltige Entwicklung (BNE), Demokratiebildung &amp; Projektlernen">Bildung für nachhaltige Entwicklung (BNE), Demokratiebildung &amp; Projektlernen</option>
-                <option value="Gesundheitsförderung, Prävention, Kinderschutz &amp; Krisenintervention">Gesundheitsförderung, Prävention, Kinderschutz &amp; Krisenintervention</option>
-              </optgroup>
-              <optgroup label="5. Schulkultur, Ganztag &amp; Mitwirkung" data-group="schulkultur-ganztag">
-                <option value="Schulklima, Soziales Lernen &amp; Fehlzeitenprävention (Klassen 5–13)">Schulklima, Soziales Lernen &amp; Fehlzeitenprävention (Klassen 5–13)</option>
-                <option value="Gebundener Ganztag, Rhythmisierung, Mensa &amp; außerunterrichtliches Schulleben">Gebundener Ganztag, Rhythmisierung, Mensa &amp; außerunterrichtliches Schulleben</option>
-                <option value="Demokratische Partizipation (SV, Klassenrat) &amp; Elternmitwirkung">Demokratische Partizipation (SV, Klassenrat) &amp; Elternmitwirkung</option>
-              </optgroup>
-              <optgroup label="6. Führung, Terminplanung, Ressourcen &amp; Qualität" data-group="fuehrung-management">
-                <option value="Jahrestermin-, Konferenz- &amp; Veranstaltungskoordination (Schuljahresplanung)">Jahrestermin-, Konferenz- &amp; Veranstaltungskoordination (Schuljahresplanung)</option>
-                <option value="Schulorganisation, Stunden-/Vertretungsplanung &amp; Ressourcensteuerung">Schulorganisation, Stunden-/Vertretungsplanung &amp; Ressourcensteuerung</option>
-                <option value="Personalentwicklung, multiprofessionelle Teams (Jg.-Teams, MPT) &amp; Fortbildung">Personalentwicklung, multiprofessionelle Teams (Jg.-Teams, MPT) &amp; Fortbildung</option>
-                <option value="Schulprogramm, interne Evaluation &amp; Qualitätsanalyse (Referenzrahmen NRW)">Schulprogramm, interne Evaluation &amp; Qualitätsanalyse (Referenzrahmen NRW)</option>
-              </optgroup>
-            </select>
+            <div class="cl-field">
+              <label for="fach">Fach</label>
+              <select class="cl-select" id="fach" name="fach"></select>
+            </div>
+            <div class="cl-field">
+              <label for="kursart">Kursart</label>
+              <select class="cl-select" id="kursart" name="kursart"></select>
+            </div>
+            <div class="cl-field">
+              <label for="dauer" id="dauer-label">Dauer der Stunde</label>
+              <input class="cl-input" type="text" id="dauer" name="dauer" list="dauer-list" autocomplete="off" enterkeyhint="next">
+              <datalist id="dauer-list"></datalist>
+            </div>
           </div>
 
           <div class="cl-field">
-            <label for="fragestellung">Fragestellung</label>
-            <div id="fragestellung-hint" class="example">
-              <span class="cl-field__hint">Beispiel: <span id="example-text-fragestellung">Wie entwickeln sich die Lernerfolge in den E- und G-Kursen im Fach Mathematik der Jahrgänge 7 bis 10 nach Einführung der neuen schulinternen Kompetenzchecklisten?</span></span>
-              <button type="button" class="cl-button cl-button--secondary" data-fill-target="fragestellung" aria-label="Beispiel für Fragestellung übernehmen">Übernehmen</button>
-            </div>
-            <textarea class="cl-textarea" id="fragestellung" name="fragestellung" rows="3" aria-describedby="fragestellung-hint fragestellung-error" placeholder="z. B. Wie entwickeln sich die Lernerfolge in den E- und G-Kursen im Fach Mathematik der Jahrgänge 7 bis 10 nach Einführung der neuen schulinternen Kompetenzchecklisten?"></textarea>
-            <p id="fragestellung-error" class="cl-field__error" hidden>Bitte geben Sie eine Fragestellung ein oder übernehmen Sie das Beispiel.</p>
+            <label for="thema">Thema</label>
+            <span id="thema-hint" class="cl-field__hint">Inhaltsfeld, Unterrichtsvorhaben oder Stichwort.</span>
+            <textarea class="cl-textarea" id="thema" name="thema" rows="2" aria-describedby="thema-hint thema-error"></textarea>
+            <p id="thema-error" class="cl-field__error" hidden>Bitte geben Sie ein Thema ein oder laden Sie die Beispielwerte.</p>
           </div>
 
-          <div class="cl-field">
-            <label for="zeitraum">Zeitraum</label>
-            <div id="zeitraum-hint" class="example">
-              <span class="cl-field__hint">Beispiel: <span id="example-text-zeitraum">Schuljahre 2023/24 bis 2025/26 (1. und 2. Halbjahr im Vergleich)</span></span>
-              <button type="button" class="cl-button cl-button--secondary" data-fill-target="zeitraum" aria-label="Beispiel für Zeitraum übernehmen">Übernehmen</button>
-            </div>
-            <input class="cl-input" type="text" id="zeitraum" name="zeitraum" enterkeyhint="next" aria-describedby="zeitraum-hint zeitraum-error" placeholder="z. B. Schuljahre 2023/24 bis 2025/26 (1. und 2. Halbjahr im Vergleich)">
-            <p id="zeitraum-error" class="cl-field__error" hidden>Bitte geben Sie den betrachteten Zeitraum an.</p>
+          <div id="field-vorlage" class="cl-field" hidden>
+            <label for="vorlage">Ihre Aufgabenstellung(en)</label>
+            <span id="vorlage-hint" class="cl-field__hint">Text der Aufgaben einfügen, ohne Namen.</span>
+            <textarea class="cl-textarea" id="vorlage" name="vorlage" rows="6" aria-describedby="vorlage-hint vorlage-error"></textarea>
+            <p id="vorlage-error" class="cl-field__error" hidden>Bitte fügen Sie die Aufgabenstellung(en) ein.</p>
           </div>
 
-          <div class="cl-field">
-            <label for="datenquelle">Datenquelle</label>
-            <div id="datenquelle-hint" class="example">
-              <span class="cl-field__hint">Beispiel: <span id="example-text-datenquelle">Anonymisierte Zeugnisnoten-Übersicht aus SchILD-NRW (Jg. 7–10), Ergebnisse der Parallelarbeiten sowie Rückmeldebögen der Fachkonferenz Mathematik</span></span>
-              <button type="button" class="cl-button cl-button--secondary" data-fill-target="datenquelle" aria-label="Beispiel für Datenquelle übernehmen">Übernehmen</button>
+          <section id="hinweise" class="cl-toast hints" aria-labelledby="hinweise-title" hidden>
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+            <div>
+              <h3 id="hinweise-title">Orientierung (keine Vorgabe der Schule)</h3>
+              <ul id="hinweise-list"></ul>
             </div>
-            <textarea class="cl-textarea" id="datenquelle" name="datenquelle" rows="3" aria-describedby="datenquelle-hint datenquelle-error" placeholder="z. B. Anonymisierte Zeugnisnoten-Übersicht aus SchILD-NRW (Jg. 7–10), Ergebnisse der Parallelarbeiten sowie Rückmeldebögen der Fachkonferenz Mathematik"></textarea>
-            <p id="datenquelle-error" class="cl-field__error" hidden>Bitte benennen Sie die genutzte(n) Datenquelle(n).</p>
-          </div>
+          </section>
 
-          <div class="cl-field">
-            <label for="ergebnis">Gewünschtes Ergebnis</label>
-            <span id="ergebnis-hint" class="cl-field__hint">Zielformat für Schulleitung, Steuergruppe, Konferenz oder Beratung.</span>
-            <select class="cl-select" id="ergebnis" name="ergebnis" aria-describedby="ergebnis-hint">
-              <option value="Strukturierte Datenanalyse mit Kennzahlen-Tabelle &amp; Maßnahmenkatalog">Strukturierte Datenanalyse mit Kennzahlen-Tabelle &amp; Maßnahmenkatalog</option>
-              <option value="Entscheidungsvorlage für Schulleitung, Steuergruppe oder Lehrerkonferenz">Entscheidungsvorlage für Schulleitung, Steuergruppe oder Lehrerkonferenz</option>
-              <option value="Bericht &amp; Diskussionsgrundlage für die Fachkonferenz / Jahrgangsteam-Sitzung">Bericht &amp; Diskussionsgrundlage für die Fachkonferenz / Jahrgangsteam-Sitzung</option>
-              <option value="Differenzierter Maßnahmenplan für Sek I (Jg. 5–10) und Sek II (EF–Q2)">Differenzierter Maßnahmenplan für Sek I (Jg. 5–10) und Sek II (EF–Q2)</option>
-              <option value="Quartals- und Schulwochen-Meilensteinplan (SW 01–41) mit Verantwortlichkeiten">Quartals- und Schulwochen-Meilensteinplan (SW 01–41) mit Verantwortlichkeiten</option>
-              <option value="Konzeptentwurf mit Evaluationskriterien für das Schulprogramm">Konzeptentwurf mit Evaluationskriterien für das Schulprogramm</option>
-              <option value="Vergleichs- und Trendanalyse (Soll-Ist-Abgleich mit Indikatoren)">Vergleichs- und Trendanalyse (Soll-Ist-Abgleich mit Indikatoren)</option>
-              <option value="Präsentationsgliederung (Folienstruktur) für Schulkonferenz oder Elternabend">Präsentationsgliederung (Folienstruktur) für Schulkonferenz oder Elternabend</option>
-              <option value="Checkliste &amp; Gesprächsleitfaden für Klassenleitungen / Beratungslehrkräfte">Checkliste &amp; Gesprächsleitfaden für Klassenleitungen / Beratungslehrkräfte</option>
-            </select>
-          </div>
+          <details class="more">
+            <summary>Weitere Angaben (optional)</summary>
+            <div class="stack">
+              <div class="cl-field">
+                <label for="vorwissen">Vorwissen und Stand der Lerngruppe</label>
+                <textarea class="cl-textarea" id="vorwissen" name="vorwissen" rows="2"></textarea>
+              </div>
+              <div class="cl-field">
+                <label for="lerngruppe">Lerngruppe, allgemein</label>
+                <span id="lerngruppe-hint" class="cl-field__hint">Zum Beispiel „heterogen, Sprachförderbedarf“. Keine Namen, keine Einzelfälle, keine Diagnosen.</span>
+                <input class="cl-input" type="text" id="lerngruppe" name="lerngruppe" aria-describedby="lerngruppe-hint">
+              </div>
+              <div class="cl-field">
+                <label for="material">Material, Lehrwerk, Hilfsmittel</label>
+                <input class="cl-input" type="text" id="material" name="material">
+              </div>
+              <div class="cl-field">
+                <label for="wuensche">Besondere Wünsche</label>
+                <textarea class="cl-textarea" id="wuensche" name="wuensche" rows="2"></textarea>
+              </div>
+            </div>
+          </details>
 
           <div class="form-actions">
             <button type="button" id="btn-reset" class="cl-button cl-button--quiet">Eingaben zurücksetzen</button>
@@ -159,19 +153,23 @@
 
         <div class="preview-foot cl-no-print">
           <div class="label-row">
-            <h3>Verbindliche Qualitätskriterien im Prompt</h3>
+            <h3>Vor dem Einfügen</h3>
             <span id="prompt-char-count" class="cl-field__hint">0 Zeichen</span>
           </div>
           <ul class="criteria">
-            <li class="cl-chip"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Quellen &amp; Schulrecht NRW</li>
-            <li class="cl-chip"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Rechenwege &amp; Grundgesamtheit (N)</li>
-            <li class="cl-chip"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Befunde vs. Hypothesen getrennt</li>
-            <li class="cl-chip"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Gesamtschule Kl. 5–13 (APO-S I / APO-GOSt)</li>
+            <li class="cl-chip"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Keine Namen, Einzelnoten oder Diagnosen</li>
+            <li class="cl-chip"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Ergebnis fachlich prüfen</li>
+            <li class="cl-chip"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Fachkonferenz-Beschlüsse gelten</li>
           </ul>
         </div>
       </section>
     </div>
   </main>
+
+  <div class="copybar cl-no-print">
+    <button type="button" id="btn-copy-bar" class="cl-button"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg><span id="copy-bar-label">Prompt kopieren</span></button>
+    <a class="cl-button cl-button--quiet" href="#preview-heading">Vorschau ansehen</a>
+  </div>
 
   <footer class="cl-footer cl-no-print">
     Teil der Curricu:lr-Familie · Version 0.1.0 ·
@@ -179,8 +177,8 @@
     <a href="hilfe.html">Hilfe</a>
   </footer>
 
-  <script src="js/data.js"></script>
-  <script src="js/prompt.js"></script>
-  <script src="js/app.js"></script>
+  <script src="js/catalog.js"></script>
+  <script src="js/unterricht-prompts.js"></script>
+  <script src="js/unterricht-app.js"></script>
 </body>
 </html>
