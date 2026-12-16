@@ -179,19 +179,5 @@ $('btn-copy').addEventListener('click', async () => {
   if (ok) copyTimer = setTimeout(() => { status.textContent = ''; }, 2000);
 });
 
-/* ---- Theme: System → Dunkel → Hell, kept in memory only ---- */
-const THEMES = [['', 'System'], ['dark', 'Dunkel'], ['light', 'Hell']];
-let theme = 0;
-$('btn-theme').addEventListener('click', () => {
-  theme = (theme + 1) % THEMES.length;
-  const [value, label] = THEMES[theme];
-  if (value) document.documentElement.dataset.theme = value;
-  else delete document.documentElement.dataset.theme;
-  $('theme-label').textContent = label;
-});
-
-// The way back only exists when served as a website next to the toolbox.
-if (location.protocol.startsWith('http')) $('back-link').hidden = false;
-
 updateExamples();
 syncPreview(true);

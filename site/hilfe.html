@@ -17,11 +17,14 @@
     <img class="logo logo--dark" src="logo/curriculr-logo-auf-dunkel.svg" alt="Curricu:lr" width="154" height="28">
     <span class="cl-header__product">Promptgenerator</span>
     <div class="cl-header__actions cl-no-print">
-      <a class="cl-button cl-button--quiet" href="./">Zum Werkzeug</a>
+      <a class="cl-button cl-button--quiet" href="index.html">Zum Werkzeug</a>
+      <a id="back-link" class="cl-button cl-button--quiet" href="../curriculr-federmaeppchen/" aria-label="Zurück zur Übersicht" title="Zurück zur Übersicht" hidden><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg><span class="label">Übersicht</span></a>
+      <button type="button" id="btn-theme" class="cl-button cl-button--quiet" aria-label="Farbschema wechseln" hidden><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg><span class="label" id="theme-label"></span></button>
+      <a class="cl-button cl-button--quiet" aria-current="page" href="#inhalt" aria-label="Hilfe" title="Hilfe"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg><span class="label">Hilfe</span></a>
     </div>
   </header>
 
-  <main class="page page--doc">
+  <main id="inhalt" class="page page--doc">
     <h1>Kurzanleitung</h1>
     <h2>Unterricht und Prüfungen</h2>
     <ol>
@@ -68,9 +71,10 @@
   </main>
 
   <footer class="cl-footer cl-no-print">
-    Teil der Curricu:lr-Familie · Version 0.2.0 ·
+    Teil der Curricu:lr-Familie · Version 0.2.1 ·
     <a href="datenschutz.html">Datenschutz</a> ·
     <a href="hilfe.html">Hilfe</a>
   </footer>
+  <script src="js/header.js"></script>
 </body>
 </html>

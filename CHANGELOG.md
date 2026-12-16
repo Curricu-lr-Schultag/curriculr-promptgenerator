@@ -4,6 +4,11 @@ Format: [Keep a Changelog](https://keepachangelog.com/de/1.1.0/) · [Semantic Ve
 
 ## [Unreleased]
 
+## [0.2.1] – 2026-12-16
+
+### Aktualisiert
+- Einheitliche Kopfzeile mit Übersicht, Hell-/Dunkelumschaltung und Hilfe.
+
 ## [0.2.0] – 2026-12-15
 
 ### Neu

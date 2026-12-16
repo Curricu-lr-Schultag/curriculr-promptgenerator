@@ -11,6 +11,7 @@ h3 { font: var(--cl-text-label); }
 
 /* ---- Header ---- */
 .cl-header { flex-wrap: wrap; }
+.cl-header__actions { flex-wrap: wrap; justify-content: flex-end; }
 .cl-header a.cl-button { text-decoration: none; }
 .logo { display: block; }
 .logo--dark { display: none; }
