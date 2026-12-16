@@ -198,19 +198,5 @@ async function copyPrompt() {
 $('btn-copy').addEventListener('click', copyPrompt);
 $('btn-copy-bar').addEventListener('click', copyPrompt);
 
-/* ---- Theme: System → Dunkel → Hell, kept in memory only ---- */
-const THEMES = [['', 'System'], ['dark', 'Dunkel'], ['light', 'Hell']];
-let theme = 0;
-$('btn-theme').addEventListener('click', () => {
-  theme = (theme + 1) % THEMES.length;
-  const [value, label] = THEMES[theme];
-  if (value) document.documentElement.dataset.theme = value;
-  else delete document.documentElement.dataset.theme;
-  $('theme-label').textContent = label;
-});
-
-// The way back only exists when served as a website next to the overview.
-if (location.protocol.startsWith('http')) $('back-link').hidden = false;
-
 updateChoices();
 syncPreview(true);
